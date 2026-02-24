@@ -1,0 +1,144 @@
+# =============================================================================
+# Beejay Toolset - Tool Inventory
+# Automated download list for fresh Kali/Parrot VM setup
+# =============================================================================
+
+# ─── APT Packages ────────────────────────────────────────────────────────────
+[apt]
+bloodhound
+bloodhound.py
+netexec
+python3-impacket
+impacket-scripts
+evil-winrm
+responder
+enum4linux-ng
+sqlmap
+ffuf
+feroxbuster
+socat
+smbclient
+rlwrap
+chisel
+proxychains4
+seclists
+wordlists
+gobuster
+wfuzz
+john
+hashcat
+nmap
+rustscan
+nuclei
+certipy-ad
+pipx
+python3-venv
+neo4j
+openvpn
+rdesktop
+xfreerdp
+
+# ─── Python Tools (pipx) ─────────────────────────────────────────────────────
+[pipx]
+certipy-ad
+bloodhound-ce-python
+coercer
+pywerview
+targetedKerberoast
+donpapi
+
+# ─── Standalone Downloads ────────────────────────────────────────────────────
+# Format: URL | filename | optional chmod
+[downloads]
+
+# -- Enumeration (Linux) --
+https://github.com/peass-ng/PEASS-ng/releases/latest/download/linpeas.sh | linpeas.sh | +x
+https://github.com/diego-treitos/linux-smart-enumeration/releases/latest/download/lse.sh | lse.sh | +x
+https://github.com/rebootuser/LinEnum/raw/master/LinEnum.sh | LinEnum.sh | +x
+https://github.com/DominicBreuker/pspy/releases/latest/download/pspy64 | pspy64 | +x
+https://github.com/DominicBreuker/pspy/releases/latest/download/pspy32 | pspy32 | +x
+https://github.com/stealthcopter/deepce/raw/main/deepce.sh | deepce.sh | +x
+
+# -- Enumeration (Windows) --
+https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEASx64.exe | winPEASx64.exe
+https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEASany.exe | winPEASany.exe
+https://raw.githubusercontent.com/itm4n/PrivescCheck/master/PrivescCheck.ps1 | PrivescCheck.ps1
+https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Privesc/PowerUp.ps1 | PowerUp.ps1
+https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/Seatbelt.exe | Seatbelt.exe
+https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/SharpUp.exe | SharpUp.exe
+
+# -- Active Directory --
+https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Recon/PowerView.ps1 | PowerView.ps1
+https://raw.githubusercontent.com/Kevin-Robertson/Powermad/master/Powermad.ps1 | Powermad.ps1
+https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/Rubeus.exe | Rubeus.exe
+https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/Certify.exe | Certify.exe
+https://github.com/BloodHoundAD/SharpHound/releases/latest/download/SharpHound-v2.5.9.zip | SharpHound.zip
+https://github.com/gentilkiwi/mimikatz/releases/latest/download/mimikatz_trunk.zip | mimikatz_trunk.zip
+https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/master/SafetyKatz.exe | SafetyKatz.exe
+https://github.com/eladshamir/Whisker/releases/latest/download/Whisker.exe | Whisker.exe
+https://github.com/ShutdownRepo/targetedKerberoast/raw/main/targetedKerberoast.py | targetedKerberoast.py | +x
+https://github.com/dirkjanm/krbrelayx/archive/refs/heads/master.zip | krbrelayx.zip
+https://raw.githubusercontent.com/Kevin-Robertson/Invoke-DNSUpdate/master/Invoke-DNSUpdate.ps1 | Invoke-DNSUpdate.ps1
+
+# -- Credential Dumping --
+https://github.com/AlessandroZ/LaZagne/releases/latest/download/LaZagne.exe | LaZagne.exe
+https://github.com/login-securite/DonPAPI/releases/latest/download/DonPAPI.zip | DonPAPI.zip
+
+# -- Privilege Escalation (Windows) --
+https://github.com/BeichenDream/GodPotato/releases/latest/download/GodPotato-NET4.exe | GodPotato-NET4.exe
+https://github.com/BeichenDream/GodPotato/releases/latest/download/GodPotato-NET35.exe | GodPotato-NET35.exe
+https://github.com/itm4n/PrintSpoofer/releases/latest/download/PrintSpoofer64.exe | PrintSpoofer64.exe
+https://github.com/itm4n/PrintSpoofer/releases/latest/download/PrintSpoofer32.exe | PrintSpoofer32.exe
+https://github.com/antonioCoco/JuicyPotatoNG/releases/latest/download/JuicyPotatoNG.zip | JuicyPotatoNG.zip
+https://github.com/zcgonvh/EfsPotato/releases/latest/download/EfsPotato.cs | EfsPotato.cs
+https://github.com/itm4n/FullPowers/releases/latest/download/FullPowers.exe | FullPowers.exe
+https://github.com/antonioCoco/RunasCs/releases/latest/download/RunasCs.zip | RunasCs.zip
+https://github.com/k4sth4/SeManageVolumeExploit/raw/main/SeManageVolumeExploit/bin/Release/SeManageVolumeExploit.exe | SeManageVolumeExploit.exe
+
+# -- GPO Abuse --
+https://github.com/FSecureLABS/SharpGPOAbuse/releases/latest/download/SharpGPOAbuse.exe | SharpGPOAbuse.exe
+
+# -- Pivoting / Tunneling --
+https://github.com/jpillora/chisel/releases/latest/download/chisel_1.10.1_linux_amd64.gz | chisel_linux_amd64.gz
+https://github.com/jpillora/chisel/releases/latest/download/chisel_1.10.1_windows_amd64.gz | chisel_windows_amd64.gz
+https://github.com/nicocha30/ligolo-ng/releases/download/v0.7.4/ligolo-ng_proxy_0.7.4_linux_amd64.tar.gz | ligolo-ng_proxy_linux.tar.gz
+https://github.com/nicocha30/ligolo-ng/releases/download/v0.7.4/ligolo-ng_agent_0.7.4_windows_amd64.zip | ligolo-ng_agent_windows.zip
+https://github.com/nicocha30/ligolo-ng/releases/download/v0.7.4/ligolo-ng_agent_0.7.4_linux_amd64.tar.gz | ligolo-ng_agent_linux.tar.gz
+
+# -- Shells / Reverse Shells --
+https://github.com/int0x33/nc.exe/raw/master/nc64.exe | nc64.exe
+https://github.com/int0x33/nc.exe/raw/master/nc.exe | nc.exe
+https://raw.githubusercontent.com/samratashok/nishang/master/Shells/Invoke-PowerShellTcp.ps1 | Invoke-PowerShellTcp.ps1
+https://raw.githubusercontent.com/samratashok/nishang/master/Shells/Invoke-PowerShellTcpOneLine.ps1 | Invoke-PowerShellTcpOneLine.ps1
+
+# -- Kerberos --
+https://github.com/ropnop/kerbrute/releases/latest/download/kerbrute_linux_amd64 | kerbrute | +x
+
+# -- Web --
+https://github.com/ysoserial/ysoserial/releases/latest/download/ysoserial-all.jar | ysoserial-all.jar
+
+# -- Coercion --
+https://github.com/topotam/PetitPotam/raw/main/PetitPotam.py | PetitPotam.py | +x
+https://github.com/leechristensen/SpoolSample/raw/master/SpoolSample/bin/Release/SpoolSample.exe | SpoolSample.exe
+
+# -- CRTP / Pentester Academy Tools --
+# These are from your local CRTP-TOOLS directory (not downloadable, copied locally)
+# SafetyKatz.exe, Loader.exe, hfs.exe, Invoke-Mimi.ps1, Invoke-PowerShellTcp.ps1
+# Find-PSRemotingLocalAdminAccess.ps1, Invoke-SessionHunter.ps1, SharpGPOAbuse.exe
+# MS-RPRN.exe, WSPCoerce.exe, WSManWinRM.exe, minidumpdotnet.exe
+
+# ─── GitHub Repos (cloned to ~/tools/) ───────────────────────────────────────
+[repos]
+https://github.com/fortra/impacket.git | impacket
+https://github.com/fox-it/bloodhound.py.git | bloodhound.py
+https://github.com/ly4k/Certipy.git | Certipy
+https://github.com/dirkjanm/krbrelayx.git | krbrelayx
+https://github.com/Kevin-Robertson/Powermad.git | Powermad
+https://github.com/samratashok/nishang.git | nishang
+https://github.com/synacktiv/GPOddity.git | GPOddity
+https://github.com/urbanadventurer/username-anarchy.git | username-anarchy
+https://github.com/byt3bl33d3r/CrackMapExec.git | CrackMapExec
+https://github.com/Hackndo/lsassy.git | lsassy
+https://github.com/itm4n/PrivescCheck.git | PrivescCheck
+https://github.com/antonioCoco/RoguePotato.git | RoguePotato
+https://github.com/0xBeejay/TrustCrawler.git | TrustCrawler
