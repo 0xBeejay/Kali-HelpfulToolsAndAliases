@@ -25,17 +25,16 @@ chmod +x install.sh
 
 ```
 ~/tools/
-├── bin/
-│   ├── ad/          PowerView, Rubeus, Mimikatz, SharpHound, Certify, Whisker, Powermad
-│   ├── privesc/     GodPotato, PrintSpoofer, JuicyPotatoNG, RunasCs, FullPowers, PowerUp
-│   ├── enum/        linpeas, winPEAS, pspy, Seatbelt, SharpUp, LinEnum, deepce
-│   ├── shells/      nc.exe, nc64.exe, Invoke-PowerShellTcp
-│   ├── pivot/       chisel (linux/windows), ligolo-ng (proxy/agent)
-│   ├── creds/       LaZagne, DonPAPI
-│   ├── coercion/    PetitPotam, SpoolSample
-│   ├── kerberos/    kerbrute, krbrelayx
-│   ├── gpo/         SharpGPOAbuse
-│   └── web/         ysoserial
+├── activedirectory/  PowerView, Rubeus, Mimikatz, SharpHound, Certify, Whisker, Powermad
+├── enumeration/      linpeas, winPEAS, pspy, Seatbelt, SharpUp, LinEnum, deepce
+├── privesc/          GodPotato, PrintSpoofer, JuicyPotatoNG, RunasCs, FullPowers, PowerUp
+├── shells/           nc.exe, nc64.exe, Invoke-PowerShellTcp
+├── pivoting/         chisel (linux/windows), ligolo-ng (proxy/agent)
+├── credentials/      LaZagne, DonPAPI
+├── coercion/         PetitPotam, SpoolSample
+├── kerberos/         kerbrute, krbrelayx
+├── gpo/              SharpGPOAbuse
+├── web/              ysoserial
 └── repos/
     ├── impacket/
     ├── Certipy/
@@ -55,6 +54,7 @@ Don't need everything? Run specific sections:
 ./install.sh repos        # Git repos only
 ./install.sh extract      # Extract archives only
 ./install.sh aliases      # Shell aliases only
+./install.sh --dry-run    # Preview what would be done (no changes)
 ```
 
 ## Shell Aliases
@@ -64,15 +64,15 @@ After install, these aliases are available:
 | Alias | Description |
 |-------|-------------|
 | `tools` | `cd ~/tools` |
-| `bins` | `cd ~/tools/bin` |
 | `repos` | `cd ~/tools/repos` |
-| `serve` | HTTP server on port 80 in bin/ (for file transfers) |
-| `serve8` | HTTP server on port 8000 in bin/ |
-| `ad` | `cd ~/tools/bin/ad` |
-| `privesc` | `cd ~/tools/bin/privesc` |
-| `enum` | `cd ~/tools/bin/enum` |
-| `shells` | `cd ~/tools/bin/shells` |
-| `pivot` | `cd ~/tools/bin/pivot` |
+| `serve` | HTTP server on port 80 in tools/ (for file transfers) |
+| `serve8` | HTTP server on port 8000 in tools/ |
+| `ad` | `cd ~/tools/activedirectory` |
+| `privesc` | `cd ~/tools/privesc` |
+| `enum` | `cd ~/tools/enumeration` |
+| `shells` | `cd ~/tools/shells` |
+| `pivot` | `cd ~/tools/pivoting` |
+| `creds` | `cd ~/tools/credentials` |
 
 ## Customization
 
@@ -92,21 +92,23 @@ https://url/to/tool.exe | filename.exe | +x
 https://github.com/user/repo.git | directory-name
 ```
 
+Downloads are auto-categorized into subdirectories based on filename matching. If a tool doesn't match any category, it goes in the `~/tools/` root.
+
 ## Idempotent
 
 Safe to run multiple times — skips anything already installed/downloaded. Run it again after a while to pull latest repo updates.
 
 ## Tool Categories
 
-| Category | Use Case |
-|----------|----------|
-| **AD** | Active Directory enumeration and exploitation (Rubeus, SharpHound, PowerView, Mimikatz, Certify) |
-| **Privesc** | Windows/Linux privilege escalation (Potatoes, PrintSpoofer, RunasCs, PowerUp) |
-| **Enum** | Host enumeration (PEAS suite, pspy, Seatbelt, LinEnum) |
-| **Shells** | Reverse shells and connectivity (nc.exe, nishang) |
-| **Pivot** | Tunneling and pivoting (chisel, ligolo-ng) |
-| **Creds** | Credential harvesting (LaZagne, DonPAPI) |
-| **Coercion** | Authentication coercion (PetitPotam, SpoolSample, PrinterBug) |
-| **Kerberos** | Kerberos attacks (kerbrute, krbrelayx, targetedKerberoast) |
-| **GPO** | Group Policy abuse (SharpGPOAbuse, GPOddity) |
-| **Web** | Web exploitation (ysoserial) |
+| Category | Directory | Use Case |
+|----------|-----------|----------|
+| **AD** | `activedirectory/` | Active Directory enumeration and exploitation (Rubeus, SharpHound, PowerView, Mimikatz, Certify) |
+| **Privesc** | `privesc/` | Windows/Linux privilege escalation (Potatoes, PrintSpoofer, RunasCs, PowerUp) |
+| **Enum** | `enumeration/` | Host enumeration (PEAS suite, pspy, Seatbelt, LinEnum) |
+| **Shells** | `shells/` | Reverse shells and connectivity (nc.exe, nishang) |
+| **Pivot** | `pivoting/` | Tunneling and pivoting (chisel, ligolo-ng) |
+| **Creds** | `credentials/` | Credential harvesting (LaZagne, DonPAPI) |
+| **Coercion** | `coercion/` | Authentication coercion (PetitPotam, SpoolSample, PrinterBug) |
+| **Kerberos** | `kerberos/` | Kerberos attacks (kerbrute, krbrelayx, targetedKerberoast) |
+| **GPO** | `gpo/` | Group Policy abuse (SharpGPOAbuse, GPOddity) |
+| **Web** | `web/` | Web exploitation (ysoserial) |

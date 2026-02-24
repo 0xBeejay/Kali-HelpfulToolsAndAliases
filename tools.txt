@@ -127,7 +127,7 @@ https://github.com/leechristensen/SpoolSample/raw/master/SpoolSample/bin/Release
 # Find-PSRemotingLocalAdminAccess.ps1, Invoke-SessionHunter.ps1, SharpGPOAbuse.exe
 # MS-RPRN.exe, WSPCoerce.exe, WSManWinRM.exe, minidumpdotnet.exe
 
-# ─── GitHub Repos (cloned to ~/tools/) ───────────────────────────────────────
+# ─── GitHub Repos (cloned to ~/tools/repos/) ─────────────────────────────────
 [repos]
 https://github.com/fortra/impacket.git | impacket
 https://github.com/fox-it/bloodhound.py.git | bloodhound.py
